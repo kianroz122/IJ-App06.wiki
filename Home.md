@@ -14,9 +14,7 @@ The game prototype must include the following new features:-
 3. A Map object that contains a set of interconnected rooms
 4. An increased set of recognised command words (minimum of 4 individually, 6 teams of 2, 8 teams of 3)
 5. A clear single objective.
-## Example Zuul Rooms
-![Zuul Starting Rooms](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-00.jpg)
-## Example of Game Requirements
+
 Our game will consist of 16 rooms based on the classic Calossal Cave Adventure and the objective is to get home before your sober meter hits 0/100. Some of the rooms have items that must be used in order to progress.
 ### Item List
 1. Nuts
@@ -32,7 +30,8 @@ Our game will consist of 16 rooms based on the classic Calossal Cave Adventure a
 
 ## Software Design
 
-### UML Use Case Diagram (20 Marks for 10 use cases
+### UML Use Case Diagram (20 Marks for 10 use cases)
+Can be found on the below link -->
 
 https://github.com/kianroz122/IJ-App06/blob/main/Images/UML%20Class%20Diagram.jpg
 Apps/blob/master/images/App06%20Use%20Cases.jpg)
