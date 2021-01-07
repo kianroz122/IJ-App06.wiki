@@ -31,11 +31,12 @@ Our game will consist of 16 rooms based on the classic Calossal Cave Adventure a
 ## Software Design
 
 ### UML Use Case Diagram (20 Marks for 10 use cases)
-Can be found on the below link -->
+
 
 
 
 ### UML Class Diagram (20 marks for 10 classes)
+Can be found on the below link -->
 https://github.com/kianroz122/IJ-App06/blob/main/Images/UML%20Class%20Diagram.jpg
 Apps/blob/master/images/App06%20Use%20Cases.jpg)
 
@@ -43,11 +44,11 @@ Apps/blob/master/images/App06%20Use%20Cases.jpg)
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 02 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
-| 04 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 05 | West from Valley | "Go West" from valley | No exit message |  | |    
+| 01 | North from square | "Go South" from valley | Enter Slit |  | |    
+| 02 | East from square | "Go West" from valley | No exit message |  | |    
+| 03 | South  from square  | "Go Home" from valley | Go where? message |  | |  
+| 04 | West from square   | "Go South" from valley | Enter Slit |  | |    
+| 05 | East from Revolutions | "Go West" from valley | No exit message |  | |    
 | 06 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
 | 07 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
 | 08 | West from Valley | "Go West" from valley | No exit message |  | |    
