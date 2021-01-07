@@ -5,12 +5,6 @@
 App06: Blacked Out
 Blacked out is based on the original Zuul game. Blacked out begins in a town square with 4 pubs available to go into, one in each direction - N,S,E,W. In total their are 16 pubs for the player to navigate their way through. Each pub has either a drink to consume or food to eat. The player begins with a sober rating of 100/100, as they consume the beers this sober rating decreases by a random amount for each drink, as they consume food the sober rating increases by a set amount. The aim of the game is to navigate their way through each pub and get home before reaching 0/100.
    
-This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
-* [Colossal Cave Adventure Play Through](https://www.youtube.com/watch?v=O3etkSoHrR8&ab_channel=GladeSwope)   
-* [Colossal Cave Adventure Short Play](https://www.youtube.com/watch?v=sfGrPM5Bxeo&ab_channel=FridayNightArcade)   
-* [Colossal Cave Adventure Clone GitHub Repo](https://www.youtube.com/watch?v=UFu1WGJP6rQ&ab_channel=RedHatDeveloper)  
-* [GitHub Repository](https://github.com/tvall43/open-adventure)   
-* [Play the Game](https://www.amc.com/shows/halt-and-catch-fire/exclusives/colossal-cave-adventure)
 ## User Requirements
 You have been tasked with creating a new small version of Zuul to use as proof of concept.  
 For this purpose you game should contain a minimum of 8 rooms for individual programmers,  12 rooms for a team of two and 16 rooms for a team of 3.  
@@ -37,9 +31,12 @@ Our game will consist of 16 rooms based on the classic Calossal Cave Adventure a
 10. Vodka
 
 ## Software Design
-### UML Use Case Diagram (20 Marks for 10 use cases)
+
+### UML Use Case Diagram (20 Marks for 10 use cases
+
 https://github.com/kianroz122/IJ-App06/blob/main/Images/UML%20Class%20Diagram.jpg
-Apps/blob/master/images/App06%20Use%20Cases.jpg)  
+Apps/blob/master/images/App06%20Use%20Cases.jpg)
+
 ### UML Class Diagram (20 marks for 10 classes)
 *The student should replace this class diagram with a class diagram of their completed game* 
 The design must be an extension of this basic design.   
