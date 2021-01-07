@@ -33,21 +33,26 @@ Our game will consist of 16 rooms based on the classic Calossal Cave Adventure a
 ### UML Use Case Diagram (20 Marks for 10 use cases)
 Can be found on the below link -->
 
+
+
+### UML Class Diagram (20 marks for 10 classes)
 https://github.com/kianroz122/IJ-App06/blob/main/Images/UML%20Class%20Diagram.jpg
 Apps/blob/master/images/App06%20Use%20Cases.jpg)
 
-### UML Class Diagram (20 marks for 10 classes)
-*The student should replace this class diagram with a class diagram of their completed game* 
-The design must be an extension of this basic design.   
-![Basic Design](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06-classes.jpg)
-*The student should include a more detailed Class Diagram *
 ## Black Box Testing (40 marks for 20 Black Box Tests)
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
 | 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
 | 02 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
+| 04 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
+| 05 | West from Valley | "Go West" from valley | No exit message |  | |    
+| 06 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 07 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
+| 08 | West from Valley | "Go West" from valley | No exit message |  | |    
+| 09 | Wrong Direction | "Go Home" from valley | Go where? message |  | |   
+| 10 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
 These walkthroughs should include*
