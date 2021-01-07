@@ -52,11 +52,11 @@ Alex:
 | 03 | South  from square  | "Go Home" from valley | Go where? message |  | |  
 | 04 | West from square   | "Go South" from valley | Enter Slit |  | |    
 | 05 | East from Revolutions | "Go West" from valley | No exit message |  | |    
-| 06 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 07 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 08 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 09 | Wrong Direction | "Go Home" from valley | Go where? message |  | |   
-| 10 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 06 | Pickup Redstripe (Revolutions) | "Go Home" from valley | Go where? message |  | |    
+| 07 | Eat Redstripe (Revolutions)  | "Go South" from valley | Enter Slit |  | |    
+| 08 | Drink Redstripe (Revolutions) | "Go West" from valley | No exit message |  | |    
+| 09 | Pickup Kebab (Queenshead) | "Go Home" from valley | Go where? message |  | |   
+| 10 | Eat Kebab (Queenshead) | "Go Home" from valley | Go where? message |  | |    
 
 Kian:
 
