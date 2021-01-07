@@ -1,8 +1,9 @@
 # App06: Zuul Game Console Application
-*[Start by creating a GitHub repository by Using This BlueJ Template](https://github.com/BNU-CO452/App06-Zuul)*    
-*[Start by creating a GitHub repository by Using This IntelliJ Ultimate IDEA Template](https://github.com/BNU-CO452/IJ-App06-Zuul2)*
+
 ## Description (10 Marks)
-*The student should replace this description with a full description of the completed game* 
+
+App06: Blacked Out
+Blacked out is based on the original Zuul game. Blacked out begins in a town square with 4 pubs available to go into, one in each direction - N,S,E,W. In total their are 16 pubs for the player to navigate their way through. Each pub has either a drink to consume or food to eat. The player begins with a sober rating of 100/100, as they consume the beers this sober rating decreases by a random amount for each drink, as they consume food the sober rating increases by a set amount. The aim of the game is to navigate their way through each pub and get home before reaching 0/100.
    
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
 * [Colossal Cave Adventure Play Through](https://www.youtube.com/watch?v=O3etkSoHrR8&ab_channel=GladeSwope)   
@@ -22,15 +23,23 @@ The game prototype must include the following new features:-
 ## Example Zuul Rooms
 ![Zuul Starting Rooms](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/Zuul-00.jpg)
 ## Example of Game Requirements
-Out game will consist of 12 rooms based on the classic Calossal Cave Adventure and the objective is to find the hidden treasure which is in a room that is difficult to find.  Some of the rooms have items that must be used in order to progress.
+Our game will consist of 16 rooms based on the classic Calossal Cave Adventure and the objective is to get home before your sober meter hits 0/100. Some of the rooms have items that must be used in order to progress.
 ### Item List
-1. Tennis racquet
-2. Ball can't be picked up without having a tennis racquet.
+1. Nuts
+2. Kebab
+3. Chicken
+4. Camden Hells
+5. Hophouse
+6. Newcastle
+7. Redstripe
+8. Strongbow
+9. Tequila
+10. Vodka
 
 ## Software Design
 ### UML Use Case Diagram (20 Marks for 10 use cases)
-*The student should add a use case diagram summarising the functionality of the game* 
-![Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06%20Use%20Cases.jpg)  
+https://github.com/kianroz122/IJ-App06/blob/main/Images/UML%20Class%20Diagram.jpg
+Apps/blob/master/images/App06%20Use%20Cases.jpg)  
 ### UML Class Diagram (20 marks for 10 classes)
 *The student should replace this class diagram with a class diagram of their completed game* 
 The design must be an extension of this basic design.   
