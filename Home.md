@@ -47,14 +47,14 @@ Alex:
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | North from square | "Go South" from valley | Enter Slit |  | |    
-| 02 | East from square | "Go West" from valley | No exit message |  | |    
-| 03 | South  from square  | "Go Home" from valley | Go where? message |  | |  
-| 04 | West from square   | "Go South" from valley | Enter Slit |  | |    
-| 05 | East from Revolutions | "Go West" from valley | No exit message |  | |    
-| 06 | Pickup Redstripe (Revolutions) | "Go Home" from valley | Go where? message |  | |    
-| 07 | Eat Redstripe (Revolutions)  | "Go South" from valley | Enter Slit |  | |    
-| 08 | Drink Redstripe (Revolutions) | "Go West" from valley | No exit message |  | |    
+| 01 | North from square | Go North | Enter Butlers | Entered Butlers | N/A|    
+| 02 | East from square | Go East | Enter Revolutions | Entered Revolutions | N/A|    
+| 03 | South  from square  | Go South | Enter Antelope | Entered Antelope | N/A |  
+| 04 | West from square   | Go West | Enter Queenshead | Entered Queenshead | N/A|    
+| 05 | East from Revolutions | Go East | Wont allow | There is no Door! | N/A|    
+| 06 | Pickup Redstripe (Revolutions) | Pickup redstripe | Redstripe picked up | Pickedup Redstripe | N/A|    
+| 07 | Eat Redstripe (Revolutions)  | Eat Redstripe | Wont allow | Sober rating <57 | Needs fixing|    
+| 08 | Drink Redstripe (Revolutions) | Drink redstripe | No exit message |  | |    
 | 09 | Pickup Kebab (Queenshead) | "Go Home" from valley | Go where? message |  | |   
 | 10 | Eat Kebab (Queenshead) | "Go Home" from valley | Go where? message |  | |    
 
