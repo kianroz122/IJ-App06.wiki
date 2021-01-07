@@ -42,6 +42,41 @@ Apps/blob/master/images/App06%20Use%20Cases.jpg)
 
 ## Black Box Testing (40 marks for 20 Black Box Tests)
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
+
+Alex:
+
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|    
+| 01 | North from square | "Go South" from valley | Enter Slit |  | |    
+| 02 | East from square | "Go West" from valley | No exit message |  | |    
+| 03 | South  from square  | "Go Home" from valley | Go where? message |  | |  
+| 04 | West from square   | "Go South" from valley | Enter Slit |  | |    
+| 05 | East from Revolutions | "Go West" from valley | No exit message |  | |    
+| 06 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 07 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
+| 08 | West from Valley | "Go West" from valley | No exit message |  | |    
+| 09 | Wrong Direction | "Go Home" from valley | Go where? message |  | |   
+| 10 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+
+Kian:
+
+
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|    
+| 01 | North from square | "Go South" from valley | Enter Slit |  | |    
+| 02 | East from square | "Go West" from valley | No exit message |  | |    
+| 03 | South  from square  | "Go Home" from valley | Go where? message |  | |  
+| 04 | West from square   | "Go South" from valley | Enter Slit |  | |    
+| 05 | East from Revolutions | "Go West" from valley | No exit message |  | |    
+| 06 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 07 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
+| 08 | West from Valley | "Go West" from valley | No exit message |  | |    
+| 09 | Wrong Direction | "Go Home" from valley | Go where? message |  | |   
+| 10 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+
+Atish:
+
+
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
 | 01 | North from square | "Go South" from valley | Enter Slit |  | |    
