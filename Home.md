@@ -107,3 +107,9 @@ These walkthroughs should include*
 https://github.com/kianroz122/IJ-App06/issues
 ## Application Evaluation (10 Marks for 5 improvements)
 *An evaluation with list of at least 5 ways the game can be improved or extended.*
+
+Add a bouncer into certain rooms
+The game doesn't end when the sober reader reaches 0
+Multiple items in rooms
+You can eat an item after drinking it
+The drink/eat function both work for drinks/food
