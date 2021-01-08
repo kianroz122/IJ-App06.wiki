@@ -35,12 +35,14 @@ Our game will consist of 16 rooms based on the classic Calossal Cave Adventure a
 ## Software Design
 
 ### UML Use Case Diagram (20 Marks for 10 use cases)
+Can be found on this link -->
 
-
+https://github.com/kianroz122/IJ-App06/blob/main/Images%20and%20walkthrough/Case%20Diagram.png
 
 
 ### UML Class Diagram (20 marks for 10 classes)
-Can be found on the below link -->
+Can be found on this link -->
+
 https://github.com/kianroz122/IJ-App06/tree/main/Images%20and%20walkthrough
 
 ## Black Box Testing (40 marks for 20 Black Box Tests)
