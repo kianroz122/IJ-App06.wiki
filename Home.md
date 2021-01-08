@@ -41,8 +41,7 @@ Our game will consist of 16 rooms based on the classic Calossal Cave Adventure a
 
 ### UML Class Diagram (20 marks for 10 classes)
 Can be found on the below link -->
-https://github.com/kianroz122/IJ-App06/blob/main/Images/UML%20Class%20Diagram.jpg
-Apps/blob/master/images/App06%20Use%20Cases.jpg)
+https://github.com/kianroz122/IJ-App06/tree/main/Images%20and%20walkthrough
 
 ## Black Box Testing (40 marks for 20 Black Box Tests)
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
@@ -94,6 +93,11 @@ Atish:
 | 09 |  |  |  |  | |   
 | 10 | |  | |  | |    
 ## Game Walkthroughs (Testing 40% of total)
+
+
+https://github.com/kianroz122/IJ-App06/tree/main/Images%20and%20walkthrough
+
+
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
 These walkthroughs should include*
 1. Going into each of the rooms
