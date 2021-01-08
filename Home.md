@@ -66,16 +66,17 @@ Kian:
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | North from square | "Go South" from valley | Enter Slit |  | |    
-| 02 | East from square | "Go West" from valley | No exit message |  | |    
-| 03 | South  from square  | "Go Home" from valley | Go where? message |  | |  
-| 04 | West from square   | "Go South" from valley | Enter Slit |  | |    
-| 05 | East from Revolutions | "Go West" from valley | No exit message |  | |    
-| 06 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 07 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 08 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 09 | Wrong Direction | "Go Home" from valley | Go where? message |  | |   
-| 10 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 01 |Get to the end of the game and exit | "Go South" from vineyard | 
+Game should show sober metre and say how good or bad it is |Prints out the score and ends the game  |When talking about the score could give more variety and say if you did well or not |    
+| 02 | Pickup food item | "Pickup pizza" | |  picks up and tells the player the item that has been picked up | |    
+| 03 | Drink food  | Drink kebab | Should have an error |  | |  
+| 04 | Drink more than limit   | "Go South" from valley | Enter Slit |  | |    
+| 05 | Wrong direction | "Go West" from valley | No exit message |  | |    
+| 06 | Drop then drink | "Go Home" from valley | Go where? message |  | |    
+| 07 | Drop then eat  | "Go South" from valley | Enter Slit |  | |    
+| 08 | Pickup Nothing | "Go West" from valley | No exit message |  | |    
+| 09 | Drink before picking up | "Go Home" from valley | Go where? message |  | |   
+| 10 | Eat before picking up | "Go Home" from valley | Go where? message |  | |    
 
 Atish:
 
