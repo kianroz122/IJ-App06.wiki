@@ -66,8 +66,7 @@ Kian:
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 |Get to the end of the game and exit | "Go South" from vineyard | 
-Game should show sober metre and say how good or bad it is |Prints out the score and ends the game  |When talking about the score could give more variety and say if you did well or not |    
+| 01 |Get to the end of the game and exit | "Go South" from vineyard | Game should show sober metre and say how good or bad it is |Prints out the score and ends the game  |When talking about the score could give more variety and say if you did well or not |    
 | 02 | Pickup food item | "Pickup pizza" | |  picks up and tells the player the item that has been picked up | |    
 | 03 | Drink food  | Drink kebab | Should have an error |  | |  
 | 04 | Drink more than limit   | "Go South" from valley | Enter Slit |  | |    
