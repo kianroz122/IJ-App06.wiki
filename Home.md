@@ -54,9 +54,9 @@ Alex:
 | 05 | East from Revolutions | Go East | Wont allow | There is no Door! | N/A|    
 | 06 | Pickup Redstripe (Revolutions) | Pickup redstripe | Redstripe picked up | Pickedup Redstripe | N/A|    
 | 07 | Eat Redstripe (Revolutions)  | Eat Redstripe | Wont allow | Sober rating <57 | Needs fixing|    
-| 08 | Drink Redstripe (Revolutions) | Drink redstripe | No exit message |  | |    
-| 09 | Pickup Kebab (Queenshead) | "Go Home" from valley | Go where? message |  | |   
-| 10 | Eat Kebab (Queenshead) | "Go Home" from valley | Go where? message |  | |    
+| 08 | Drink Redstripe (Revolutions) | Drink redstripe | Sober rating decreases | Sober Rating <46 | N/A|    
+| 09 | Pickup Kebab (Queenshead) | Pickup Kebab | Kebab added to Inventory | Kebab picked up | N/A|   
+| 10 | Eat Kebab (Queenshead) | Eat Kebab | Sober rating increases | Sober rating <54 | N/A|    
 
 Kian:
 
