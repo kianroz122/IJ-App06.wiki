@@ -79,16 +79,16 @@ Atish:
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | North from square | "Go South" from valley | Enter Slit |  | |    
-| 02 | East from square | "Go West" from valley | No exit message |  | |    
-| 03 | South  from square  | "Go Home" from valley | Go where? message |  | |  
-| 04 | West from square   | "Go South" from valley | Enter Slit |  | |    
-| 05 | East from Revolutions | "Go West" from valley | No exit message |  | |    
-| 06 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
-| 07 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 08 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 09 | Wrong Direction | "Go Home" from valley | Go where? message |  | |   
-| 10 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 01 |  | |  |  | |    
+| 02 |  |  |  |  | |    
+| 03 |  |  |  |  | |  
+| 04 |   |  |  |  | |    
+| 05 | |  |  |  | |    
+| 06 |  |  | |  | |    
+| 07 |  | |  |  | |    
+| 08 | |  | |  | |    
+| 09 |  |  |  |  | |   
+| 10 | |  | |  | |    
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
 These walkthroughs should include*
