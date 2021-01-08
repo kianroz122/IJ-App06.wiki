@@ -113,8 +113,6 @@ https://github.com/kianroz122/IJ-App06/issues
 
 When me, Kian and Atish designed Blacked out we initially wanted to add a bouncer to the door of 1 of the rooms (pubs), this bouncer would ask a question that the player would be required to answer before being granted access to that specific room. We decided against this when we began coding the game. This would extend the game and add a separate element for the user to interact with.
 
-Blacked Out was initially supposed to end in two ways; 1) when the user reaches the 'Home' rooms and 2) when the sober reader reaches 0, indicting that the player is too intoxicated to continue. Currently the game will only finish when the user reaches the home room with a sober reading of 0 or less. Although the game still has one way of ending we initially wanted two ways. This would enhance the UE.
-
 In order to make the game more interactive and ensure that the user spends more time in each room we would like to add multiple items into certain rooms. Currently in each room their is 1 item only. This would extend the gameplay.
 
 Once a food item; Kebab, Chicken, Nuts are picked up, the player is allowed to chose to either eat OR drink them with the same effect. The sober reader works accurately as designed. We would like to differentiate between the eat and drink function for food and drink.
