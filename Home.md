@@ -67,15 +67,15 @@ Kian:
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
 | 01 |Get to the end of the game and exit | "Go South" from vineyard | Game should show sober metre and say how good or bad it is |Prints out the score and ends the game  |When talking about the score could give more variety and say if you did well or not |    
-| 02 | Pickup food item | "Pickup pizza" | |  picks up and tells the player the item that has been picked up | |    
-| 03 | Drink food  | Drink kebab | Should have an error |  | |  
-| 04 | Drink more than limit   | "Go South" from valley | Enter Slit |  | |    
-| 05 | Wrong direction | "Go West" from valley | No exit message |  | |    
-| 06 | Drop then drink | "Go Home" from valley | Go where? message |  | |    
-| 07 | Drop then eat  | "Go South" from valley | Enter Slit |  | |    
-| 08 | Pickup Nothing | "Go West" from valley | No exit message |  | |    
-| 09 | Drink before picking up | "Go Home" from valley | Go where? message |  | |   
-| 10 | Eat before picking up | "Go Home" from valley | Go where? message |  | |    
+| 02 | Pickup food item | "Pickup pizza" |Should pickup and be able to eat it |  picks up and tells the player the item that has been picked up | |    
+| 03 | Drink food  | Drink kebab | Should have an error | Sober rating = 57 | |  
+| 04 | Drink more than limit   | Drink vodka| Should end the game |Sober limit =  -11  | game ends once you move room|    
+| 05 | Wrong direction | Go north | wont let them and will print an error | "There's no Door" | |    
+| 06 | Drop then drink | Drop then Drink vodka | Won't allow | Lowers the sober rate | |    
+| 07 | Drop then eat  | Drop then eat pizza | won't allow | raises the sober rate  | |    
+| 08 | Pickup Nothing | pickup | won't let you | prints Pickup what | |    
+| 09 | Drink before picking up | Drink | won't allow | sober rate goes down | |   
+| 10 | Eat before picking up | Eat  | won't allow | sober rate goes up | |    
 
 Atish:
 
