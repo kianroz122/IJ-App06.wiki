@@ -123,4 +123,6 @@ In order to make the game more interactive and ensure that the user spends more 
 
 Once a food item; Kebab, Chicken, Nuts are picked up, the player is allowed to chose to either eat OR drink them with the same effect. The sober reader works accurately as designed. We would like to differentiate between the eat and drink function for food and drink.
 
+The sober meter starts at 100 and should drop down to 0. However, it goes into minus numbers. This should be ammended to stop at 0.
+
 Once a food or drink item is picked up by the player they have the option to drop it. Once dropped they can then eat it. We would like to stop the player from being able to do this in order to make the game more accurate.
