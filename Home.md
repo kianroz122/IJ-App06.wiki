@@ -84,14 +84,14 @@ Atish:
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 |  | |  |  | |    
-| 02 |  |  |  |  | |    
-| 03 |  |  |  |  | |  
-| 04 |   |  |  |  | |    
-| 05 | |  |  |  | |    
-| 06 |  |  | |  | |    
-| 07 |  | |  |  | |    
-| 08 | |  | |  | |    
+| 01 | Start of game | Go |"Go where?"   | "Go where?"  |  |    
+| 02 | typing in south | south  |"I don't know what you mean"  |"I don't know what you mean"  |  |    
+| 03 | going into a pub | Go pub |"welcome to pub"  |"there is no door"  | gives a response of there is no door |  
+| 04 | exiting south and entering north  |"go north"  |"you are in butlers"  |it says where you are and shows the item that is available  | |    
+| 05 |picking up nothing |pick up   |"pick up what"  | accurate response given | |    
+| 06 | Drinking |Drink |Sober rating has been reduced to 79> from 100" |  |Expected when drinking for sober rating to drop |    
+| 07 | dropping an item that has not been picked up |"there is nothing to drop" |"I don't know what you mean"  |  | |    
+| 08 | going west |  | |  | |    
 | 09 |  |  |  |  | |   
 | 10 | |  | |  | |    
 ## Game Walkthroughs (Testing 40% of total)
