@@ -90,10 +90,10 @@ Atish:
 | 04 | exiting south and entering north  |"go north"  |"you are in butlers"  |it says where you are and shows the item that is available  | |    
 | 05 |picking up nothing |pick up   |"pick up what"  | accurate response given | |    
 | 06 | Drinking |Drink |Sober rating has been reduced to 79> from 100" |  |Expected when drinking for sober rating to drop |    
-| 07 | dropping an item that has not been picked up |"there is nothing to drop" |"I don't know what you mean"  |  | |    
-| 08 | going west |  | |  | |    
-| 09 |  |  |  |  | |   
-| 10 | |  | |  | |    
+| 07 | dropping an item that has not been picked up |drop |"I don't know what you mean"  |  | |    
+| 08 | going west | go west |"you are in queenshead" |  |shows the item that is available in the area |    
+| 09 | picking up a drink that isn't available |pickup drink  |"there is no drink in this room"  |"there is no drink in this room"  | |   
+| 10 |drinking below 0  | drink | "sober rating reduced"|"sober rating= -2>  | it allows the sober rating to be below 0 into the minus |    
 ## Game Walkthroughs (Testing 40% of total)
 
 
